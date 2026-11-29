@@ -1,0 +1,4 @@
+# The Druid’s Casebook
+Static GitHub Pages starter. Extract all files into repository root, commit, publish, then Settings > Pages > Deploy from a branch > main > /(root). Open the resulting HTTPS URL. Offline caching starts after first successful visit. Browser installation support varies.
+
+Three original draft cases only; no verified 2026 citations, medication dosing protocols or diagnostic images. Do not use as a clinical reference. Research links are search leads. The ten species branches are a coverage framework, not a complete disease inventory. Add cases to cases.js with stable unique IDs; never reuse IDs. Update cache version in sw.js for releases. Progress is local to browser/origin; export backups before clearing storage or moving devices. Tree growth uses self-assessed scores; milestones beyond the initial cases require future content. Journal export is plain text. No server or accounts. 
