@@ -1,0 +1,4327 @@
+{
+  "sources": {
+    "miami": [
+      "Clinical Avian Medicine, Appendices I & III (University of Miami Avian and Wildlife Laboratory; adult chemistry, heparinized plasma; CBC EDTA/Unopette)",
+      "https://www.harrisonsbirdfoods.com/wp-content/uploads/2024/02/appendix.pdf"
+    ],
+    "grey": [
+      "Gaspar et al. 2021, Table 1; captive African grey parrots, 239 birds, 459 specimens",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC11927104/"
+    ],
+    "dragon": [
+      "Howard & Jaensch 2021, Table 1 as corrected June 2025; wild central bearded dragons, pooled population (not captive-specific)",
+      "https://doi.org/10.1111/avj.13457"
+    ],
+    "lab": [
+      "LABOKLIN 2024/25 compendium, pp. 412–414; laboratory-specific small mammal ranges, December 2023",
+      "https://laboklin.nl/wp-content/uploads/compendium_eng.pdf#page=412"
+    ],
+    "antech": [
+      "Antech test guide (user-supplied PDF, Dec 15 2026); test composition only, not reference intervals",
+      "https://www.antechdiagnostics.com/test-guide/"
+    ]
+  },
+  "profiles": {
+    "grey": {
+      "name": "African grey parrot",
+      "group": "avian",
+      "note": "University of Miami historical teaching ranges; group entries are not individual species validation. Match specimen, method and life stage. African grey CBC uses Gaspar et al. instead.",
+      "rows": {
+        "pcv": {
+          "name": "PCV",
+          "unit": "%",
+          "min": 38,
+          "max": 59,
+          "source": "grey",
+          "group": "CBC",
+          "upper": false
+        },
+        "hgb": {
+          "name": "Hemoglobin",
+          "unit": "g/L",
+          "min": 105,
+          "max": 154,
+          "source": "grey",
+          "group": "CBC",
+          "upper": false
+        },
+        "rbc": {
+          "name": "RBC",
+          "unit": "×10⁶/µL",
+          "min": 2.3,
+          "max": 3.3,
+          "source": "grey",
+          "group": "CBC",
+          "upper": false
+        },
+        "mcv": {
+          "name": "MCV",
+          "unit": "fL",
+          "min": 145.5,
+          "max": 199.7,
+          "source": "grey",
+          "group": "CBC",
+          "upper": false
+        },
+        "mch": {
+          "name": "MCH",
+          "unit": "pg",
+          "min": 38.3,
+          "max": 55.6,
+          "source": "grey",
+          "group": "CBC",
+          "upper": false
+        },
+        "mchc": {
+          "name": "MCHC",
+          "unit": "g/L",
+          "min": 232,
+          "max": 313,
+          "source": "grey",
+          "group": "CBC",
+          "upper": false
+        },
+        "wbc": {
+          "name": "WBC",
+          "unit": "×10³/µL",
+          "min": 2.7,
+          "max": 12.6,
+          "source": "grey",
+          "group": "CBC",
+          "upper": false
+        },
+        "het": {
+          "name": "Heterophils",
+          "unit": "×10³/µL",
+          "min": 1.2,
+          "max": 10.2,
+          "source": "grey",
+          "group": "CBC",
+          "upper": false
+        },
+        "lym": {
+          "name": "Lymphocytes",
+          "unit": "×10³/µL",
+          "min": 0.8,
+          "max": 4.3,
+          "source": "grey",
+          "group": "CBC",
+          "upper": false
+        },
+        "mono": {
+          "name": "Monocytes",
+          "unit": "×10³/µL",
+          "min": 0,
+          "max": 0.6,
+          "source": "grey",
+          "group": "CBC",
+          "upper": false
+        },
+        "baso": {
+          "name": "Basophils",
+          "unit": "×10³/µL",
+          "min": 0,
+          "max": 0.1,
+          "source": "grey",
+          "group": "CBC",
+          "upper": false
+        },
+        "eos": {
+          "name": "Eosinophils",
+          "unit": "×10³/µL",
+          "min": 0,
+          "max": 0.2,
+          "source": "grey",
+          "group": "CBC",
+          "upper": false
+        },
+        "ast": {
+          "name": "AST (SGOT)",
+          "unit": "U/L",
+          "min": 100,
+          "max": 365,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "ck": {
+          "name": "CK (CPK)",
+          "unit": "U/L",
+          "min": 165,
+          "max": 412,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "ca": {
+          "name": "Total calcium",
+          "unit": "mg/dL",
+          "min": 8.5,
+          "max": 13,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "chol": {
+          "name": "Cholesterol",
+          "unit": "mg/dL",
+          "min": 160,
+          "max": 425,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "glu": {
+          "name": "Glucose",
+          "unit": "mg/dL",
+          "min": 190,
+          "max": 350,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "phos": {
+          "name": "Phosphorus",
+          "unit": "mg/dL",
+          "min": 3.2,
+          "max": 5.4,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "k": {
+          "name": "Potassium",
+          "unit": "mmol/L",
+          "min": 2.9,
+          "max": 4.6,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "na": {
+          "name": "Sodium",
+          "unit": "mmol/L",
+          "min": 157,
+          "max": 165,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "tp": {
+          "name": "Total protein",
+          "unit": "g/dL",
+          "min": 3,
+          "max": 4.6,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "ua": {
+          "name": "Uric acid",
+          "unit": "mg/dL",
+          "min": 4.5,
+          "max": 9.5,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "ldh": {
+          "name": "LDH",
+          "unit": "U/L",
+          "min": 145,
+          "max": 465,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "bile": {
+          "name": "Bile acids",
+          "unit": "µmol/L",
+          "min": 13,
+          "max": 90,
+          "source": "miami",
+          "group": "Bile acids",
+          "upper": false
+        },
+        "prealb": {
+          "name": "Prealbumin",
+          "unit": "g/dL",
+          "min": 0.03,
+          "max": 1.35,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        },
+        "ealb": {
+          "name": "Albumin (electrophoresis)",
+          "unit": "g/dL",
+          "min": 1.57,
+          "max": 3.23,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        },
+        "a1": {
+          "name": "Alpha-1",
+          "unit": "g/dL",
+          "min": 0.02,
+          "max": 0.27,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        },
+        "a2": {
+          "name": "Alpha-2",
+          "unit": "g/dL",
+          "min": 0.05,
+          "max": 0.25,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        },
+        "beta": {
+          "name": "Beta",
+          "unit": "g/dL",
+          "min": 0.35,
+          "max": 0.66,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        },
+        "gamma": {
+          "name": "Gamma",
+          "unit": "g/dL",
+          "min": 0.11,
+          "max": 0.71,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        }
+      }
+    },
+    "amazon": {
+      "name": "Amazon parrot (group)",
+      "group": "avian",
+      "note": "University of Miami historical teaching ranges; group entries are not individual species validation. Match specimen, method and life stage. African grey CBC uses Gaspar et al. instead.",
+      "rows": {
+        "wbc": {
+          "name": "WBC",
+          "unit": "×10³/µL",
+          "min": 6,
+          "max": 11,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "rbc": {
+          "name": "RBC",
+          "unit": "×10⁶/µL",
+          "min": 2.4,
+          "max": 4,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "pcv": {
+          "name": "Hematocrit / PCV",
+          "unit": "%",
+          "min": 40,
+          "max": 50,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "hetp": {
+          "name": "Heterophils",
+          "unit": "%",
+          "min": 55,
+          "max": 80,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "eosp": {
+          "name": "Eosinophils",
+          "unit": "%",
+          "min": 0,
+          "max": 1,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "basop": {
+          "name": "Basophils",
+          "unit": "%",
+          "min": 0,
+          "max": 1,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "monop": {
+          "name": "Monocytes",
+          "unit": "%",
+          "min": 0,
+          "max": 3,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "lymp": {
+          "name": "Lymphocytes",
+          "unit": "%",
+          "min": 20,
+          "max": 45,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "ast": {
+          "name": "AST (SGOT)",
+          "unit": "U/L",
+          "min": 130,
+          "max": 350,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "ck": {
+          "name": "CK (CPK)",
+          "unit": "U/L",
+          "min": 55,
+          "max": 345,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "ca": {
+          "name": "Total calcium",
+          "unit": "mg/dL",
+          "min": 8.5,
+          "max": 14,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "chol": {
+          "name": "Cholesterol",
+          "unit": "mg/dL",
+          "min": 180,
+          "max": 305,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "glu": {
+          "name": "Glucose",
+          "unit": "mg/dL",
+          "min": 190,
+          "max": 345,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "phos": {
+          "name": "Phosphorus",
+          "unit": "mg/dL",
+          "min": 3.1,
+          "max": 5.5,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "k": {
+          "name": "Potassium",
+          "unit": "mmol/L",
+          "min": 3,
+          "max": 4.5,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "na": {
+          "name": "Sodium",
+          "unit": "mmol/L",
+          "min": 125,
+          "max": 155,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "tp": {
+          "name": "Total protein",
+          "unit": "g/dL",
+          "min": 3,
+          "max": 5,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "ua": {
+          "name": "Uric acid",
+          "unit": "mg/dL",
+          "min": 2.3,
+          "max": 10,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "ldh": {
+          "name": "LDH",
+          "unit": "U/L",
+          "min": 155,
+          "max": 425,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "bile": {
+          "name": "Bile acids",
+          "unit": "µmol/L",
+          "min": 18,
+          "max": 60,
+          "source": "miami",
+          "group": "Bile acids",
+          "upper": false
+        },
+        "prealb": {
+          "name": "Prealbumin",
+          "unit": "g/dL",
+          "min": 0.35,
+          "max": 1.05,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        },
+        "ealb": {
+          "name": "Albumin (electrophoresis)",
+          "unit": "g/dL",
+          "min": 1.9,
+          "max": 3.52,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        },
+        "a1": {
+          "name": "Alpha-1",
+          "unit": "g/dL",
+          "min": 0.05,
+          "max": 0.32,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        },
+        "a2": {
+          "name": "Alpha-2",
+          "unit": "g/dL",
+          "min": 0.07,
+          "max": 0.32,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        },
+        "beta": {
+          "name": "Beta",
+          "unit": "g/dL",
+          "min": 0.38,
+          "max": 0.76,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        },
+        "gamma": {
+          "name": "Gamma",
+          "unit": "g/dL",
+          "min": 0.17,
+          "max": 0.76,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        }
+      }
+    },
+    "budgie": {
+      "name": "Budgerigar",
+      "group": "avian",
+      "note": "University of Miami historical teaching ranges; group entries are not individual species validation. Match specimen, method and life stage. African grey CBC uses Gaspar et al. instead.",
+      "rows": {
+        "wbc": {
+          "name": "WBC",
+          "unit": "×10³/µL",
+          "min": 3,
+          "max": 8.5,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "rbc": {
+          "name": "RBC",
+          "unit": "×10⁶/µL",
+          "min": 2.4,
+          "max": 4,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "pcv": {
+          "name": "Hematocrit / PCV",
+          "unit": "%",
+          "min": 40,
+          "max": 50,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "hetp": {
+          "name": "Heterophils",
+          "unit": "%",
+          "min": 50,
+          "max": 75,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "eosp": {
+          "name": "Eosinophils",
+          "unit": "%",
+          "min": 0,
+          "max": 2,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "basop": {
+          "name": "Basophils",
+          "unit": "%",
+          "min": 0,
+          "max": 1,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "monop": {
+          "name": "Monocytes",
+          "unit": "%",
+          "min": 0,
+          "max": 2,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "lymp": {
+          "name": "Lymphocytes",
+          "unit": "%",
+          "min": 25,
+          "max": 45,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "ast": {
+          "name": "AST (SGOT)",
+          "unit": "U/L",
+          "min": 145,
+          "max": 350,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "ck": {
+          "name": "CK (CPK)",
+          "unit": "U/L",
+          "min": 90,
+          "max": 300,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "ca": {
+          "name": "Total calcium",
+          "unit": "mg/dL",
+          "min": 6.5,
+          "max": 11,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "chol": {
+          "name": "Cholesterol",
+          "unit": "mg/dL",
+          "min": 145,
+          "max": 275,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "glu": {
+          "name": "Glucose",
+          "unit": "mg/dL",
+          "min": 190,
+          "max": 390,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "phos": {
+          "name": "Phosphorus",
+          "unit": "mg/dL",
+          "min": 3,
+          "max": 5.2,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "k": {
+          "name": "Potassium",
+          "unit": "mmol/L",
+          "min": 2.2,
+          "max": 3.9,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "na": {
+          "name": "Sodium",
+          "unit": "mmol/L",
+          "min": 139,
+          "max": 165,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "tp": {
+          "name": "Total protein",
+          "unit": "g/dL",
+          "min": 2.5,
+          "max": 4.5,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "ua": {
+          "name": "Uric acid",
+          "unit": "mg/dL",
+          "min": 4.5,
+          "max": 14,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "ldh": {
+          "name": "LDH",
+          "unit": "U/L",
+          "min": 145,
+          "max": 435,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "bile": {
+          "name": "Bile acids",
+          "unit": "µmol/L",
+          "min": 15,
+          "max": 70,
+          "source": "miami",
+          "group": "Bile acids",
+          "upper": false
+        },
+        "prealb": {
+          "name": "Prealbumin",
+          "unit": "g/dL",
+          "min": 0.48,
+          "max": 1.21,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        },
+        "ealb": {
+          "name": "Albumin (electrophoresis)",
+          "unit": "g/dL",
+          "min": 0.79,
+          "max": 1.35,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        },
+        "a1": {
+          "name": "Alpha-1",
+          "unit": "g/dL",
+          "min": 0.08,
+          "max": 0.21,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        },
+        "a2": {
+          "name": "Alpha-2",
+          "unit": "g/dL",
+          "min": 0.05,
+          "max": 0.16,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        },
+        "beta": {
+          "name": "Beta",
+          "unit": "g/dL",
+          "min": 0.35,
+          "max": 0.75,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        },
+        "gamma": {
+          "name": "Gamma",
+          "unit": "g/dL",
+          "min": 0.15,
+          "max": 0.55,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        }
+      }
+    },
+    "canary": {
+      "name": "Canary",
+      "group": "avian",
+      "note": "University of Miami historical teaching ranges; group entries are not individual species validation. Match specimen, method and life stage. African grey CBC uses Gaspar et al. instead.",
+      "rows": {
+        "wbc": {
+          "name": "WBC",
+          "unit": "×10³/µL",
+          "min": 4,
+          "max": 9,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "rbc": {
+          "name": "RBC",
+          "unit": "×10⁶/µL",
+          "min": 2.5,
+          "max": 3.8,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "pcv": {
+          "name": "Hematocrit / PCV",
+          "unit": "%",
+          "min": 40,
+          "max": 49,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "hetp": {
+          "name": "Heterophils",
+          "unit": "%",
+          "min": 50,
+          "max": 80,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "eosp": {
+          "name": "Eosinophils",
+          "unit": "%",
+          "min": 0,
+          "max": 2,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "basop": {
+          "name": "Basophils",
+          "unit": "%",
+          "min": 0,
+          "max": 1,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "monop": {
+          "name": "Monocytes",
+          "unit": "%",
+          "min": 0,
+          "max": 1,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "lymp": {
+          "name": "Lymphocytes",
+          "unit": "%",
+          "min": 20,
+          "max": 45,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "ast": {
+          "name": "AST (SGOT)",
+          "unit": "U/L",
+          "min": 145,
+          "max": 345,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "ck": {
+          "name": "CK (CPK)",
+          "unit": "U/L",
+          "min": 55,
+          "max": 350,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "ca": {
+          "name": "Total calcium",
+          "unit": "mg/dL",
+          "min": 5.5,
+          "max": 13.5,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "chol": {
+          "name": "Cholesterol",
+          "unit": "mg/dL",
+          "min": 150,
+          "max": 400,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "glu": {
+          "name": "Glucose",
+          "unit": "mg/dL",
+          "min": 205,
+          "max": 435,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "phos": {
+          "name": "Phosphorus",
+          "unit": "mg/dL",
+          "min": 2.9,
+          "max": 4.9,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "k": {
+          "name": "Potassium",
+          "unit": "mmol/L",
+          "min": 2.2,
+          "max": 4.5,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "na": {
+          "name": "Sodium",
+          "unit": "mmol/L",
+          "min": 135,
+          "max": 165,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "tp": {
+          "name": "Total protein",
+          "unit": "g/dL",
+          "min": 2.8,
+          "max": 4.5,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "ua": {
+          "name": "Uric acid",
+          "unit": "mg/dL",
+          "min": 4,
+          "max": 12,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "ldh": {
+          "name": "LDH",
+          "unit": "U/L",
+          "min": 120,
+          "max": 450,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "bile": {
+          "name": "Bile acids",
+          "unit": "µmol/L",
+          "min": 23,
+          "max": 90,
+          "source": "miami",
+          "group": "Bile acids",
+          "upper": false
+        },
+        "prealb": {
+          "name": "Prealbumin",
+          "unit": "g/dL",
+          "min": 0.35,
+          "max": 0.98,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        },
+        "ealb": {
+          "name": "Albumin (electrophoresis)",
+          "unit": "g/dL",
+          "min": 0.81,
+          "max": 1.23,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        },
+        "a1": {
+          "name": "Alpha-1",
+          "unit": "g/dL",
+          "min": 0.08,
+          "max": 0.16,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        },
+        "a2": {
+          "name": "Alpha-2",
+          "unit": "g/dL",
+          "min": 0.05,
+          "max": 0.22,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        },
+        "beta": {
+          "name": "Beta",
+          "unit": "g/dL",
+          "min": 0.3,
+          "max": 0.71,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        },
+        "gamma": {
+          "name": "Gamma",
+          "unit": "g/dL",
+          "min": 0.16,
+          "max": 0.63,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        }
+      }
+    },
+    "cockatiel": {
+      "name": "Cockatiel",
+      "group": "avian",
+      "note": "University of Miami historical teaching ranges; group entries are not individual species validation. Match specimen, method and life stage. African grey CBC uses Gaspar et al. instead.",
+      "rows": {
+        "wbc": {
+          "name": "WBC",
+          "unit": "×10³/µL",
+          "min": 5,
+          "max": 10,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "rbc": {
+          "name": "RBC",
+          "unit": "×10⁶/µL",
+          "min": 2.2,
+          "max": 3.9,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "pcv": {
+          "name": "Hematocrit / PCV",
+          "unit": "%",
+          "min": 40,
+          "max": 49,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "hetp": {
+          "name": "Heterophils",
+          "unit": "%",
+          "min": 55,
+          "max": 80,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "eosp": {
+          "name": "Eosinophils",
+          "unit": "%",
+          "min": 0,
+          "max": 2,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "basop": {
+          "name": "Basophils",
+          "unit": "%",
+          "min": 0,
+          "max": 2,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "monop": {
+          "name": "Monocytes",
+          "unit": "%",
+          "min": 0,
+          "max": 2,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "lymp": {
+          "name": "Lymphocytes",
+          "unit": "%",
+          "min": 20,
+          "max": 45,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "ast": {
+          "name": "AST (SGOT)",
+          "unit": "U/L",
+          "min": 95,
+          "max": 345,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "ck": {
+          "name": "CK (CPK)",
+          "unit": "U/L",
+          "min": 30,
+          "max": 245,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "ca": {
+          "name": "Total calcium",
+          "unit": "mg/dL",
+          "min": 8,
+          "max": 13,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "chol": {
+          "name": "Cholesterol",
+          "unit": "mg/dL",
+          "min": 140,
+          "max": 360,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "glu": {
+          "name": "Glucose",
+          "unit": "mg/dL",
+          "min": 200,
+          "max": 445,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "phos": {
+          "name": "Phosphorus",
+          "unit": "mg/dL",
+          "min": 3.2,
+          "max": 4.8,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "k": {
+          "name": "Potassium",
+          "unit": "mmol/L",
+          "min": 2.4,
+          "max": 4.6,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "na": {
+          "name": "Sodium",
+          "unit": "mmol/L",
+          "min": 130,
+          "max": 153,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "tp": {
+          "name": "Total protein",
+          "unit": "g/dL",
+          "min": 2.4,
+          "max": 4.1,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "ua": {
+          "name": "Uric acid",
+          "unit": "mg/dL",
+          "min": 3.5,
+          "max": 10.5,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "ldh": {
+          "name": "LDH",
+          "unit": "U/L",
+          "min": 120,
+          "max": 455,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "bile": {
+          "name": "Bile acids",
+          "unit": "µmol/L",
+          "min": 20,
+          "max": 85,
+          "source": "miami",
+          "group": "Bile acids",
+          "upper": false
+        },
+        "prealb": {
+          "name": "Prealbumin",
+          "unit": "g/dL",
+          "min": 0.8,
+          "max": 1.6,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        },
+        "ealb": {
+          "name": "Albumin (electrophoresis)",
+          "unit": "g/dL",
+          "min": 0.7,
+          "max": 1.8,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        },
+        "a1": {
+          "name": "Alpha-1",
+          "unit": "g/dL",
+          "min": 0.05,
+          "max": 0.3,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        },
+        "a2": {
+          "name": "Alpha-2",
+          "unit": "g/dL",
+          "min": 0.05,
+          "max": 0.3,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        },
+        "beta": {
+          "name": "Beta",
+          "unit": "g/dL",
+          "min": 0.3,
+          "max": 0.78,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        },
+        "gamma": {
+          "name": "Gamma",
+          "unit": "g/dL",
+          "min": 0.11,
+          "max": 0.53,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        }
+      }
+    },
+    "cockatoo": {
+      "name": "Cockatoo (group)",
+      "group": "avian",
+      "note": "University of Miami historical teaching ranges; group entries are not individual species validation. Match specimen, method and life stage. African grey CBC uses Gaspar et al. instead.",
+      "rows": {
+        "wbc": {
+          "name": "WBC",
+          "unit": "×10³/µL",
+          "min": 5,
+          "max": 11,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "rbc": {
+          "name": "RBC",
+          "unit": "×10⁶/µL",
+          "min": 2.4,
+          "max": 4.2,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "pcv": {
+          "name": "Hematocrit / PCV",
+          "unit": "%",
+          "min": 40,
+          "max": 48,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "hetp": {
+          "name": "Heterophils",
+          "unit": "%",
+          "min": 55,
+          "max": 80,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "eosp": {
+          "name": "Eosinophils",
+          "unit": "%",
+          "min": 0,
+          "max": 2,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "basop": {
+          "name": "Basophils",
+          "unit": "%",
+          "min": 0,
+          "max": 1,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "monop": {
+          "name": "Monocytes",
+          "unit": "%",
+          "min": 0,
+          "max": 1,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "lymp": {
+          "name": "Lymphocytes",
+          "unit": "%",
+          "min": 20,
+          "max": 45,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "ast": {
+          "name": "AST (SGOT)",
+          "unit": "U/L",
+          "min": 145,
+          "max": 355,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "ck": {
+          "name": "CK (CPK)",
+          "unit": "U/L",
+          "min": 95,
+          "max": 305,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "ca": {
+          "name": "Total calcium",
+          "unit": "mg/dL",
+          "min": 8,
+          "max": 13,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "chol": {
+          "name": "Cholesterol",
+          "unit": "mg/dL",
+          "min": 145,
+          "max": 355,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "glu": {
+          "name": "Glucose",
+          "unit": "mg/dL",
+          "min": 185,
+          "max": 355,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "phos": {
+          "name": "Phosphorus",
+          "unit": "mg/dL",
+          "min": 2.5,
+          "max": 5.5,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "k": {
+          "name": "Potassium",
+          "unit": "mmol/L",
+          "min": 2.5,
+          "max": 4.5,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "na": {
+          "name": "Sodium",
+          "unit": "mmol/L",
+          "min": 130,
+          "max": 155,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "tp": {
+          "name": "Total protein",
+          "unit": "g/dL",
+          "min": 3,
+          "max": 5,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "ua": {
+          "name": "Uric acid",
+          "unit": "mg/dL",
+          "min": 3.5,
+          "max": 10.5,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "ldh": {
+          "name": "LDH",
+          "unit": "U/L",
+          "min": 220,
+          "max": 550,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "bile": {
+          "name": "Bile acids",
+          "unit": "µmol/L",
+          "min": 25,
+          "max": 87,
+          "source": "miami",
+          "group": "Bile acids",
+          "upper": false
+        },
+        "prealb": {
+          "name": "Prealbumin",
+          "unit": "g/dL",
+          "min": 0.24,
+          "max": 1.18,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        },
+        "ealb": {
+          "name": "Albumin (electrophoresis)",
+          "unit": "g/dL",
+          "min": 1.8,
+          "max": 3.1,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        },
+        "a1": {
+          "name": "Alpha-1",
+          "unit": "g/dL",
+          "min": 0.05,
+          "max": 0.18,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        },
+        "a2": {
+          "name": "Alpha-2",
+          "unit": "g/dL",
+          "min": 0.04,
+          "max": 0.36,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        },
+        "beta": {
+          "name": "Beta",
+          "unit": "g/dL",
+          "min": 0.35,
+          "max": 0.82,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        },
+        "gamma": {
+          "name": "Gamma",
+          "unit": "g/dL",
+          "min": 0.21,
+          "max": 0.65,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        }
+      }
+    },
+    "conure": {
+      "name": "Conure (group; not green-cheek-specific)",
+      "group": "avian",
+      "note": "University of Miami historical teaching ranges; group entries are not individual species validation. Match specimen, method and life stage. African grey CBC uses Gaspar et al. instead.",
+      "rows": {
+        "wbc": {
+          "name": "WBC",
+          "unit": "×10³/µL",
+          "min": 4,
+          "max": 11,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "rbc": {
+          "name": "RBC",
+          "unit": "×10⁶/µL",
+          "min": 2.5,
+          "max": 4.1,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "pcv": {
+          "name": "Hematocrit / PCV",
+          "unit": "%",
+          "min": 40,
+          "max": 49,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "hetp": {
+          "name": "Heterophils",
+          "unit": "%",
+          "min": 55,
+          "max": 75,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "eosp": {
+          "name": "Eosinophils",
+          "unit": "%",
+          "min": 0,
+          "max": 2,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "basop": {
+          "name": "Basophils",
+          "unit": "%",
+          "min": 0,
+          "max": 1,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "monop": {
+          "name": "Monocytes",
+          "unit": "%",
+          "min": 0,
+          "max": 2,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "lymp": {
+          "name": "Lymphocytes",
+          "unit": "%",
+          "min": 25,
+          "max": 45,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "ast": {
+          "name": "AST (SGOT)",
+          "unit": "U/L",
+          "min": 125,
+          "max": 345,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "ck": {
+          "name": "CK (CPK)",
+          "unit": "U/L",
+          "min": 35,
+          "max": 355,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "ca": {
+          "name": "Total calcium",
+          "unit": "mg/dL",
+          "min": 7,
+          "max": 15,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "chol": {
+          "name": "Cholesterol",
+          "unit": "mg/dL",
+          "min": 120,
+          "max": 400,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "glu": {
+          "name": "Glucose",
+          "unit": "mg/dL",
+          "min": 200,
+          "max": 345,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "phos": {
+          "name": "Phosphorus",
+          "unit": "mg/dL",
+          "min": 2,
+          "max": 10,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "k": {
+          "name": "Potassium",
+          "unit": "mmol/L",
+          "min": 3,
+          "max": 4.5,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "na": {
+          "name": "Sodium",
+          "unit": "mmol/L",
+          "min": 135,
+          "max": 149,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "tp": {
+          "name": "Total protein",
+          "unit": "g/dL",
+          "min": 3,
+          "max": 4.2,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "ua": {
+          "name": "Uric acid",
+          "unit": "mg/dL",
+          "min": 2.5,
+          "max": 11,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "ldh": {
+          "name": "LDH",
+          "unit": "U/L",
+          "min": 120,
+          "max": 390,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "bile": {
+          "name": "Bile acids",
+          "unit": "µmol/L",
+          "min": 15,
+          "max": 55,
+          "source": "miami",
+          "group": "Bile acids",
+          "upper": false
+        },
+        "prealb": {
+          "name": "Prealbumin",
+          "unit": "g/dL",
+          "min": 0.18,
+          "max": 0.98,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        },
+        "ealb": {
+          "name": "Albumin (electrophoresis)",
+          "unit": "g/dL",
+          "min": 1.9,
+          "max": 2.6,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        },
+        "a1": {
+          "name": "Alpha-1",
+          "unit": "g/dL",
+          "min": 0.04,
+          "max": 0.23,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        },
+        "a2": {
+          "name": "Alpha-2",
+          "unit": "g/dL",
+          "min": 0.08,
+          "max": 0.26,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        },
+        "beta": {
+          "name": "Beta",
+          "unit": "g/dL",
+          "min": 0.38,
+          "max": 0.77,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        },
+        "gamma": {
+          "name": "Gamma",
+          "unit": "g/dL",
+          "min": 0.32,
+          "max": 0.61,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        }
+      }
+    },
+    "eclectus": {
+      "name": "Eclectus parrot",
+      "group": "avian",
+      "note": "University of Miami historical teaching ranges; group entries are not individual species validation. Match specimen, method and life stage. African grey CBC uses Gaspar et al. instead.",
+      "rows": {
+        "wbc": {
+          "name": "WBC",
+          "unit": "×10³/µL",
+          "min": 4,
+          "max": 10,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "rbc": {
+          "name": "RBC",
+          "unit": "×10⁶/µL",
+          "min": 2.4,
+          "max": 3.9,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "pcv": {
+          "name": "Hematocrit / PCV",
+          "unit": "%",
+          "min": 40,
+          "max": 47,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "hetp": {
+          "name": "Heterophils",
+          "unit": "%",
+          "min": 55,
+          "max": 70,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "eosp": {
+          "name": "Eosinophils",
+          "unit": "%",
+          "min": 0,
+          "max": 1,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "basop": {
+          "name": "Basophils",
+          "unit": "%",
+          "min": 0,
+          "max": 2,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "monop": {
+          "name": "Monocytes",
+          "unit": "%",
+          "min": 0,
+          "max": 2,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "lymp": {
+          "name": "Lymphocytes",
+          "unit": "%",
+          "min": 30,
+          "max": 45,
+          "source": "miami",
+          "group": "CBC",
+          "upper": false
+        },
+        "ast": {
+          "name": "AST (SGOT)",
+          "unit": "U/L",
+          "min": 120,
+          "max": 370,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "ck": {
+          "name": "CK (CPK)",
+          "unit": "U/L",
+          "min": 220,
+          "max": 345,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "ca": {
+          "name": "Total calcium",
+          "unit": "mg/dL",
+          "min": 7,
+          "max": 13,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "chol": {
+          "name": "Cholesterol",
+          "unit": "mg/dL",
+          "min": 130,
+          "max": 350,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "glu": {
+          "name": "Glucose",
+          "unit": "mg/dL",
+          "min": 145,
+          "max": 245,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "phos": {
+          "name": "Phosphorus",
+          "unit": "mg/dL",
+          "min": 2.9,
+          "max": 6.5,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "k": {
+          "name": "Potassium",
+          "unit": "mmol/L",
+          "min": 3.5,
+          "max": 4.3,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "na": {
+          "name": "Sodium",
+          "unit": "mmol/L",
+          "min": 130,
+          "max": 145,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "tp": {
+          "name": "Total protein",
+          "unit": "g/dL",
+          "min": 2.8,
+          "max": 3.8,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "ua": {
+          "name": "Uric acid",
+          "unit": "mg/dL",
+          "min": 2.5,
+          "max": 11,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "ldh": {
+          "name": "LDH",
+          "unit": "U/L",
+          "min": 200,
+          "max": 425,
+          "source": "miami",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "bile": {
+          "name": "Bile acids",
+          "unit": "µmol/L",
+          "min": 10,
+          "max": 61,
+          "source": "miami",
+          "group": "Bile acids",
+          "upper": false
+        },
+        "prealb": {
+          "name": "Prealbumin",
+          "unit": "g/dL",
+          "min": 0.05,
+          "max": 0.74,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        },
+        "ealb": {
+          "name": "Albumin (electrophoresis)",
+          "unit": "g/dL",
+          "min": 2.3,
+          "max": 2.6,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        },
+        "a1": {
+          "name": "Alpha-1",
+          "unit": "g/dL",
+          "min": 0.09,
+          "max": 0.19,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        },
+        "a2": {
+          "name": "Alpha-2",
+          "unit": "g/dL",
+          "min": 0.11,
+          "max": 0.21,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        },
+        "beta": {
+          "name": "Beta",
+          "unit": "g/dL",
+          "min": 0.35,
+          "max": 0.62,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        },
+        "gamma": {
+          "name": "Gamma",
+          "unit": "g/dL",
+          "min": 0.22,
+          "max": 0.51,
+          "source": "miami",
+          "group": "Protein electrophoresis",
+          "upper": false
+        }
+      }
+    },
+    "dragon": {
+      "name": "Central bearded dragon (Pogona vitticeps)",
+      "group": "reptile",
+      "note": "Wild free-ranging cohort; not validated for captive dragons; sex, season and reproduction influence results. Corrected uric acid units are mmol/L.",
+      "rows": {
+        "pcv": {
+          "name": "PCV",
+          "unit": "%",
+          "min": 19,
+          "max": 47,
+          "source": "dragon",
+          "group": "CBC",
+          "upper": false
+        },
+        "wbc": {
+          "name": "WBC",
+          "unit": "×10³/µL",
+          "min": 3.9,
+          "max": 19,
+          "source": "dragon",
+          "group": "CBC",
+          "upper": false
+        },
+        "het": {
+          "name": "Heterophils",
+          "unit": "×10³/µL",
+          "min": 1,
+          "max": 11.6,
+          "source": "dragon",
+          "group": "CBC",
+          "upper": false
+        },
+        "lym": {
+          "name": "Lymphocytes",
+          "unit": "×10³/µL",
+          "min": 0.9,
+          "max": 8.4,
+          "source": "dragon",
+          "group": "CBC",
+          "upper": false
+        },
+        "mono": {
+          "name": "Monocytes",
+          "unit": "×10³/µL",
+          "min": 0.3,
+          "max": 4.9,
+          "source": "dragon",
+          "group": "CBC",
+          "upper": false
+        },
+        "eos": {
+          "name": "Eosinophils",
+          "unit": "×10³/µL",
+          "min": 0,
+          "max": 0.1,
+          "source": "dragon",
+          "group": "CBC",
+          "upper": false
+        },
+        "baso": {
+          "name": "Basophils",
+          "unit": "×10³/µL",
+          "min": 0,
+          "max": 2,
+          "source": "dragon",
+          "group": "CBC",
+          "upper": false
+        },
+        "urea": {
+          "name": "Urea (not BUN)",
+          "unit": "mmol/L",
+          "min": 0.2,
+          "max": 0.6,
+          "source": "dragon",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "ua": {
+          "name": "Uric acid",
+          "unit": "mmol/L",
+          "min": 0.09,
+          "max": 1.59,
+          "source": "dragon",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "glu": {
+          "name": "Glucose",
+          "unit": "mmol/L",
+          "min": 8.5,
+          "max": 17.1,
+          "source": "dragon",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "ast": {
+          "name": "AST",
+          "unit": "IU",
+          "min": 5,
+          "max": 52,
+          "source": "dragon",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "tp": {
+          "name": "Total protein",
+          "unit": "g/L",
+          "min": 25,
+          "max": 56,
+          "source": "dragon",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "alb": {
+          "name": "Albumin",
+          "unit": "g/L",
+          "min": 13,
+          "max": 34,
+          "source": "dragon",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "glob": {
+          "name": "Globulin",
+          "unit": "g/L",
+          "min": 10,
+          "max": 38,
+          "source": "dragon",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "ca": {
+          "name": "Total calcium",
+          "unit": "mmol/L",
+          "min": 2,
+          "max": 4.3,
+          "source": "dragon",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "phos": {
+          "name": "Phosphate",
+          "unit": "mmol/L",
+          "min": 0.9,
+          "max": 2.6,
+          "source": "dragon",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "ck": {
+          "name": "Creatine kinase",
+          "unit": "IU",
+          "min": 46,
+          "max": 4851,
+          "source": "dragon",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "bile": {
+          "name": "Bile acids",
+          "unit": "µmol/L",
+          "min": 1,
+          "max": 30,
+          "source": "dragon",
+          "group": "Bile acids",
+          "upper": false
+        }
+      }
+    },
+    "rabbit": {
+      "name": "Rabbit",
+      "group": "mammal",
+      "note": "LABOKLIN laboratory-specific published intervals. Preserve reported SI units; one-sided limits are not full intervals.",
+      "rows": {
+        "rbc": {
+          "name": "RBC",
+          "unit": "×10⁶/µL",
+          "min": 4.4,
+          "max": 7.4,
+          "source": "lab",
+          "group": "CBC",
+          "upper": false
+        },
+        "pcv": {
+          "name": "Hematocrit",
+          "unit": "%",
+          "min": 28,
+          "max": 48,
+          "source": "lab",
+          "group": "CBC",
+          "upper": false
+        },
+        "hgb": {
+          "name": "Hemoglobin",
+          "unit": "g/L",
+          "min": 89.6,
+          "max": 153.8,
+          "source": "lab",
+          "group": "CBC",
+          "upper": false
+        },
+        "wbc": {
+          "name": "WBC",
+          "unit": "×10³/µL",
+          "min": 2.7,
+          "max": 12.2,
+          "source": "lab",
+          "group": "CBC",
+          "upper": false
+        },
+        "seg": {
+          "name": "Segmented granulocytes",
+          "unit": "×10³/µL",
+          "min": 0.9,
+          "max": 7.8,
+          "source": "lab",
+          "group": "CBC",
+          "upper": false
+        },
+        "lym": {
+          "name": "Lymphocytes",
+          "unit": "×10³/µL",
+          "min": 0.4,
+          "max": 6.6,
+          "source": "lab",
+          "group": "CBC",
+          "upper": false
+        },
+        "plt": {
+          "name": "Platelets",
+          "unit": "×10³/µL",
+          "min": 225.5,
+          "max": 905.3,
+          "source": "lab",
+          "group": "CBC",
+          "upper": false
+        },
+        "segp": {
+          "name": "Segmented granulocytes",
+          "unit": "%",
+          "min": 32,
+          "max": 64,
+          "source": "lab",
+          "group": "CBC",
+          "upper": false
+        },
+        "lymp": {
+          "name": "Lymphocytes",
+          "unit": "%",
+          "min": 13,
+          "max": 54,
+          "source": "lab",
+          "group": "CBC",
+          "upper": false
+        },
+        "chol": {
+          "name": "Cholesterol",
+          "unit": "mmol/L",
+          "min": 0.3,
+          "max": 1.7,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "glu": {
+          "name": "Glucose",
+          "unit": "mmol/L",
+          "min": 5.8,
+          "max": 14.8,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "tp": {
+          "name": "Total protein",
+          "unit": "g/L",
+          "min": 47.7,
+          "max": 73.6,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "urea": {
+          "name": "Urea",
+          "unit": "mmol/L",
+          "min": 2.6,
+          "max": 10.3,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "ca": {
+          "name": "Total calcium",
+          "unit": "mmol/L",
+          "min": 3,
+          "max": 4.3,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "phos": {
+          "name": "Phosphate",
+          "unit": "mmol/L",
+          "min": 0.5,
+          "max": 2.2,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "k": {
+          "name": "Potassium",
+          "unit": "mmol/L",
+          "min": 3.5,
+          "max": 6,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "na": {
+          "name": "Sodium",
+          "unit": "mmol/L",
+          "min": 132.6,
+          "max": 154,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "alt": {
+          "name": "ALT",
+          "unit": "U/L",
+          "min": null,
+          "max": 113,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": true
+        },
+        "alp": {
+          "name": "ALP",
+          "unit": "U/L",
+          "min": null,
+          "max": 640,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": true
+        },
+        "ast": {
+          "name": "AST",
+          "unit": "U/L",
+          "min": null,
+          "max": 64,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": true
+        },
+        "ck": {
+          "name": "CK",
+          "unit": "U/L",
+          "min": null,
+          "max": 2281,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": true
+        },
+        "mono": {
+          "name": "Monocytes",
+          "unit": "×10³/µL",
+          "min": 0.08,
+          "max": 1.7,
+          "source": "lab",
+          "group": "CBC",
+          "upper": false
+        },
+        "eos": {
+          "name": "Eosinophils",
+          "unit": "×10³/µL",
+          "min": 0.07,
+          "max": 0.2,
+          "source": "lab",
+          "group": "CBC",
+          "upper": false
+        },
+        "baso": {
+          "name": "Basophils",
+          "unit": "×10³/µL",
+          "min": 0.06,
+          "max": 1.1,
+          "source": "lab",
+          "group": "CBC",
+          "upper": false
+        },
+        "crea": {
+          "name": "Creatinine",
+          "unit": "µmol/L",
+          "min": 51.4,
+          "max": 154.4,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "tbili": {
+          "name": "Total bilirubin",
+          "unit": "µmol/L",
+          "min": 0.3,
+          "max": 2.5,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "bile": {
+          "name": "Bile acids",
+          "unit": "µmol/L",
+          "min": 0.76,
+          "max": 19.63,
+          "source": "lab",
+          "group": "Bile acids",
+          "upper": false
+        }
+      }
+    },
+    "guinea": {
+      "name": "Guinea pig",
+      "group": "mammal",
+      "note": "LABOKLIN laboratory-specific published intervals. Preserve reported SI units; one-sided limits are not full intervals.",
+      "rows": {
+        "rbc": {
+          "name": "RBC",
+          "unit": "×10⁶/µL",
+          "min": 4.51,
+          "max": 6.36,
+          "source": "lab",
+          "group": "CBC",
+          "upper": false
+        },
+        "pcv": {
+          "name": "Hematocrit",
+          "unit": "%",
+          "min": 39,
+          "max": 55,
+          "source": "lab",
+          "group": "CBC",
+          "upper": false
+        },
+        "hgb": {
+          "name": "Hemoglobin",
+          "unit": "g/L",
+          "min": 117,
+          "max": 169,
+          "source": "lab",
+          "group": "CBC",
+          "upper": false
+        },
+        "wbc": {
+          "name": "WBC",
+          "unit": "×10³/µL",
+          "min": 2.9,
+          "max": 14.4,
+          "source": "lab",
+          "group": "CBC",
+          "upper": false
+        },
+        "seg": {
+          "name": "Segmented granulocytes",
+          "unit": "×10³/µL",
+          "min": 0.9,
+          "max": 5.1,
+          "source": "lab",
+          "group": "CBC",
+          "upper": false
+        },
+        "lym": {
+          "name": "Lymphocytes",
+          "unit": "×10³/µL",
+          "min": 1.4,
+          "max": 10.7,
+          "source": "lab",
+          "group": "CBC",
+          "upper": false
+        },
+        "plt": {
+          "name": "Platelets",
+          "unit": "×10³/µL",
+          "min": 273,
+          "max": 745,
+          "source": "lab",
+          "group": "CBC",
+          "upper": false
+        },
+        "segp": {
+          "name": "Segmented granulocytes",
+          "unit": "%",
+          "min": 12,
+          "max": 62,
+          "source": "lab",
+          "group": "CBC",
+          "upper": false
+        },
+        "lymp": {
+          "name": "Lymphocytes",
+          "unit": "%",
+          "min": 28,
+          "max": 84,
+          "source": "lab",
+          "group": "CBC",
+          "upper": false
+        },
+        "chol": {
+          "name": "Cholesterol",
+          "unit": "mmol/L",
+          "min": 0.3,
+          "max": 1.7,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "glu": {
+          "name": "Glucose",
+          "unit": "mmol/L",
+          "min": 5,
+          "max": 16,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "tp": {
+          "name": "Total protein",
+          "unit": "g/L",
+          "min": 44,
+          "max": 66,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "urea": {
+          "name": "Urea",
+          "unit": "mmol/L",
+          "min": 3.3,
+          "max": 10.3,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "ca": {
+          "name": "Total calcium",
+          "unit": "mmol/L",
+          "min": 2.4,
+          "max": 3.1,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "phos": {
+          "name": "Phosphate",
+          "unit": "mmol/L",
+          "min": 1,
+          "max": 7,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "k": {
+          "name": "Potassium",
+          "unit": "mmol/L",
+          "min": 4.5,
+          "max": 8.8,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "na": {
+          "name": "Sodium",
+          "unit": "mmol/L",
+          "min": 130,
+          "max": 150,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "alt": {
+          "name": "ALT",
+          "unit": "U/L",
+          "min": null,
+          "max": 113,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": true
+        },
+        "alp": {
+          "name": "ALP",
+          "unit": "U/L",
+          "min": null,
+          "max": 674,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": true
+        },
+        "ast": {
+          "name": "AST",
+          "unit": "U/L",
+          "min": null,
+          "max": 205,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": true
+        },
+        "ck": {
+          "name": "CK",
+          "unit": "U/L",
+          "min": null,
+          "max": 5102,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": true
+        },
+        "eos": {
+          "name": "Eosinophils",
+          "unit": "×10³/µL",
+          "min": null,
+          "max": 1.5,
+          "source": "lab",
+          "group": "CBC",
+          "upper": true
+        },
+        "baso": {
+          "name": "Basophils",
+          "unit": "×10³/µL",
+          "min": null,
+          "max": 0.11,
+          "source": "lab",
+          "group": "CBC",
+          "upper": true
+        },
+        "mono": {
+          "name": "Monocytes",
+          "unit": "×10³/µL",
+          "min": null,
+          "max": 0.7,
+          "source": "lab",
+          "group": "CBC",
+          "upper": true
+        },
+        "crea": {
+          "name": "Creatinine",
+          "unit": "µmol/L",
+          "min": null,
+          "max": 77,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": true
+        },
+        "tbili": {
+          "name": "Total bilirubin",
+          "unit": "µmol/L",
+          "min": null,
+          "max": 1.6,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": true
+        },
+        "bile": {
+          "name": "Bile acids",
+          "unit": "µmol/L",
+          "min": null,
+          "max": 84.5,
+          "source": "lab",
+          "group": "Bile acids",
+          "upper": true
+        }
+      }
+    },
+    "ferret": {
+      "name": "Ferret",
+      "group": "mammal",
+      "note": "LABOKLIN laboratory-specific published intervals. Preserve reported SI units; one-sided limits are not full intervals.",
+      "rows": {
+        "rbc": {
+          "name": "RBC",
+          "unit": "×10⁶/µL",
+          "min": 7.4,
+          "max": 13,
+          "source": "lab",
+          "group": "CBC",
+          "upper": false
+        },
+        "pcv": {
+          "name": "Hematocrit",
+          "unit": "%",
+          "min": 40,
+          "max": 70,
+          "source": "lab",
+          "group": "CBC",
+          "upper": false
+        },
+        "hgb": {
+          "name": "Hemoglobin",
+          "unit": "g/L",
+          "min": 139,
+          "max": 219,
+          "source": "lab",
+          "group": "CBC",
+          "upper": false
+        },
+        "wbc": {
+          "name": "WBC",
+          "unit": "×10³/µL",
+          "min": 3,
+          "max": 16.8,
+          "source": "lab",
+          "group": "CBC",
+          "upper": false
+        },
+        "seg": {
+          "name": "Segmented granulocytes",
+          "unit": "×10³/µL",
+          "min": 0.9,
+          "max": 7.4,
+          "source": "lab",
+          "group": "CBC",
+          "upper": false
+        },
+        "lym": {
+          "name": "Lymphocytes",
+          "unit": "×10³/µL",
+          "min": 0.6,
+          "max": 10.5,
+          "source": "lab",
+          "group": "CBC",
+          "upper": false
+        },
+        "plt": {
+          "name": "Platelets",
+          "unit": "×10³/µL",
+          "min": 172,
+          "max": 1281,
+          "source": "lab",
+          "group": "CBC",
+          "upper": false
+        },
+        "segp": {
+          "name": "Segmented granulocytes",
+          "unit": "%",
+          "min": 17,
+          "max": 82,
+          "source": "lab",
+          "group": "CBC",
+          "upper": false
+        },
+        "lymp": {
+          "name": "Lymphocytes",
+          "unit": "%",
+          "min": 13,
+          "max": 81,
+          "source": "lab",
+          "group": "CBC",
+          "upper": false
+        },
+        "chol": {
+          "name": "Cholesterol",
+          "unit": "mmol/L",
+          "min": 2.4,
+          "max": 7.1,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "glu": {
+          "name": "Glucose",
+          "unit": "mmol/L",
+          "min": 3,
+          "max": 8.5,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "tp": {
+          "name": "Total protein",
+          "unit": "g/L",
+          "min": 55,
+          "max": 78,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "urea": {
+          "name": "Urea",
+          "unit": "mmol/L",
+          "min": 4.8,
+          "max": 16.9,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "ca": {
+          "name": "Total calcium",
+          "unit": "mmol/L",
+          "min": 2,
+          "max": 2.6,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "phos": {
+          "name": "Phosphate",
+          "unit": "mmol/L",
+          "min": 1,
+          "max": 3.1,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "k": {
+          "name": "Potassium",
+          "unit": "mmol/L",
+          "min": 3.9,
+          "max": 5.9,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "na": {
+          "name": "Sodium",
+          "unit": "mmol/L",
+          "min": 140.1,
+          "max": 169.7,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "alt": {
+          "name": "ALT",
+          "unit": "U/L",
+          "min": null,
+          "max": 450,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": true
+        },
+        "alp": {
+          "name": "ALP",
+          "unit": "U/L",
+          "min": null,
+          "max": 228,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": true
+        },
+        "ast": {
+          "name": "AST",
+          "unit": "U/L",
+          "min": null,
+          "max": 324,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": true
+        },
+        "ck": {
+          "name": "CK",
+          "unit": "U/L",
+          "min": null,
+          "max": 1740,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": true
+        },
+        "eos": {
+          "name": "Eosinophils",
+          "unit": "×10³/µL",
+          "min": null,
+          "max": 0.7,
+          "source": "lab",
+          "group": "CBC",
+          "upper": true
+        },
+        "baso": {
+          "name": "Basophils",
+          "unit": "×10³/µL",
+          "min": null,
+          "max": 0.2,
+          "source": "lab",
+          "group": "CBC",
+          "upper": true
+        },
+        "mono": {
+          "name": "Monocytes",
+          "unit": "×10³/µL",
+          "min": null,
+          "max": 0.5,
+          "source": "lab",
+          "group": "CBC",
+          "upper": true
+        },
+        "crea": {
+          "name": "Creatinine",
+          "unit": "µmol/L",
+          "min": 23,
+          "max": 77,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "tbili": {
+          "name": "Total bilirubin",
+          "unit": "µmol/L",
+          "min": null,
+          "max": 3.3,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": true
+        },
+        "bile": {
+          "name": "Bile acids",
+          "unit": "µmol/L",
+          "min": null,
+          "max": 28.9,
+          "source": "lab",
+          "group": "Bile acids",
+          "upper": true
+        },
+        "alb": {
+          "name": "Albumin",
+          "unit": "g/L",
+          "min": 28,
+          "max": 44,
+          "source": "lab",
+          "group": "Chemistry",
+          "upper": false
+        },
+        "andro": {
+          "name": "Androstenedione",
+          "unit": "ng/dL",
+          "min": null,
+          "max": 428,
+          "source": "lab",
+          "group": "Adrenal androgen panel",
+          "upper": true
+        },
+        "prog": {
+          "name": "17-OH progesterone",
+          "unit": "ng/dL",
+          "min": null,
+          "max": 26.1,
+          "source": "lab",
+          "group": "Adrenal androgen panel",
+          "upper": true
+        },
+        "estr": {
+          "name": "Estradiol",
+          "unit": "pg/mL",
+          "min": 5,
+          "max": 16.5,
+          "source": "lab",
+          "group": "Adrenal androgen panel",
+          "upper": false
+        }
+      }
+    }
+  },
+  "panels": [
+    {
+      "id": "ex-avian-chem",
+      "group": "avian",
+      "name": "Avian comprehensive chemistry",
+      "code": "AE010",
+      "specimen": "Heparinized plasma",
+      "components": [
+        "tp",
+        "alb",
+        "glob",
+        "ast",
+        "cl",
+        "chol",
+        "glu",
+        "phos",
+        "ca",
+        "ck",
+        "na",
+        "k",
+        "ua"
+      ],
+      "pages": "7–9"
+    },
+    {
+      "id": "ex-avian-std",
+      "group": "avian",
+      "name": "Avian standard chemistry",
+      "code": "AE040",
+      "specimen": "Heparinized plasma",
+      "components": [
+        "tp",
+        "ast",
+        "phos",
+        "glu",
+        "ca",
+        "ck",
+        "ua"
+      ],
+      "pages": "26–28"
+    },
+    {
+      "id": "ex-avian-cbc",
+      "group": "avian",
+      "name": "Avian CBC",
+      "code": "AE270",
+      "specimen": "Heparinized whole blood + fresh smears",
+      "components": [
+        "wbc",
+        "pcv",
+        "het",
+        "bands",
+        "lym",
+        "mono",
+        "eos",
+        "baso",
+        "azuro",
+        "thrombocytes",
+        "parasites"
+      ],
+      "pages": "4–5, 10–11"
+    },
+    {
+      "id": "ex-avian-combo",
+      "group": "avian",
+      "name": "Avian comprehensive chemistry + CBC",
+      "code": "AE020",
+      "specimen": "Heparinized plasma + whole blood; smear as applicable",
+      "components": [
+        "tp",
+        "alb",
+        "glob",
+        "ast",
+        "cl",
+        "chol",
+        "glu",
+        "phos",
+        "ca",
+        "ck",
+        "na",
+        "k",
+        "ua",
+        "wbc",
+        "pcv",
+        "het",
+        "bands",
+        "lym",
+        "mono",
+        "eos",
+        "baso",
+        "azuro",
+        "thrombocytes",
+        "parasites"
+      ],
+      "pages": "10–11"
+    },
+    {
+      "id": "ex-avian-stdcombo",
+      "group": "avian",
+      "name": "Avian standard chemistry + CBC",
+      "code": "AE050",
+      "specimen": "Heparinized plasma + whole blood",
+      "components": [
+        "tp",
+        "ast",
+        "phos",
+        "glu",
+        "ca",
+        "ck",
+        "ua",
+        "wbc",
+        "pcv",
+        "het",
+        "bands",
+        "lym",
+        "mono",
+        "eos",
+        "baso",
+        "azuro",
+        "thrombocytes",
+        "parasites"
+      ],
+      "pages": "29–30"
+    },
+    {
+      "id": "ex-reptile-chem",
+      "group": "reptile",
+      "name": "Reptile comprehensive chemistry",
+      "code": "AE150",
+      "specimen": "Heparinized plasma",
+      "components": [
+        "tp",
+        "alb",
+        "glob",
+        "urea",
+        "ast",
+        "phos",
+        "glu",
+        "ca",
+        "cl",
+        "ck",
+        "na",
+        "k",
+        "ua"
+      ],
+      "pages": "7–9"
+    },
+    {
+      "id": "ex-reptile-std",
+      "group": "reptile",
+      "name": "Reptile standard chemistry",
+      "code": "AE170",
+      "specimen": "Heparinized plasma",
+      "components": [
+        "tp",
+        "ast",
+        "phos",
+        "glu",
+        "ca",
+        "cl",
+        "ck",
+        "na",
+        "k",
+        "nak",
+        "ua"
+      ],
+      "pages": "26–28"
+    },
+    {
+      "id": "ex-reptile-cbc",
+      "group": "reptile",
+      "name": "Reptile CBC",
+      "code": "AE270",
+      "specimen": "Heparinized whole blood + fresh smears",
+      "components": [
+        "wbc",
+        "pcv",
+        "het",
+        "bands",
+        "lym",
+        "mono",
+        "eos",
+        "baso",
+        "azuro",
+        "thrombocytes",
+        "parasites"
+      ],
+      "pages": "4–5, 10–11"
+    },
+    {
+      "id": "ex-reptile-combo",
+      "group": "reptile",
+      "name": "Reptile comprehensive chemistry + CBC",
+      "code": "AE160",
+      "specimen": "Heparinized plasma + whole blood; smear as applicable",
+      "components": [
+        "tp",
+        "alb",
+        "glob",
+        "urea",
+        "ast",
+        "phos",
+        "glu",
+        "ca",
+        "cl",
+        "ck",
+        "na",
+        "k",
+        "ua",
+        "wbc",
+        "pcv",
+        "het",
+        "bands",
+        "lym",
+        "mono",
+        "eos",
+        "baso",
+        "azuro",
+        "thrombocytes",
+        "parasites"
+      ],
+      "pages": "10–11"
+    },
+    {
+      "id": "ex-reptile-stdcombo",
+      "group": "reptile",
+      "name": "Reptile standard chemistry + CBC",
+      "code": "AE180",
+      "specimen": "Heparinized plasma + whole blood",
+      "components": [
+        "tp",
+        "ast",
+        "phos",
+        "glu",
+        "ca",
+        "cl",
+        "ck",
+        "na",
+        "k",
+        "nak",
+        "ua",
+        "wbc",
+        "pcv",
+        "het",
+        "bands",
+        "lym",
+        "mono",
+        "eos",
+        "baso",
+        "azuro",
+        "thrombocytes",
+        "parasites"
+      ],
+      "pages": "29–30"
+    },
+    {
+      "id": "ex-mammal-chem",
+      "group": "mammal",
+      "name": "Small mammal comprehensive chemistry",
+      "code": "AE190",
+      "specimen": "Serum",
+      "components": [
+        "tp",
+        "alb",
+        "glob",
+        "alp",
+        "ast",
+        "alt",
+        "tbili",
+        "urea",
+        "ca",
+        "cl",
+        "chol",
+        "crea",
+        "ck",
+        "glu",
+        "phos",
+        "k",
+        "na"
+      ],
+      "pages": "7–9"
+    },
+    {
+      "id": "ex-mammal-std",
+      "group": "mammal",
+      "name": "Small mammal standard chemistry",
+      "code": "AE210",
+      "specimen": "Serum",
+      "components": [
+        "tp",
+        "tbili",
+        "alp",
+        "alt",
+        "phos",
+        "urea",
+        "crea",
+        "cl",
+        "glu",
+        "ca",
+        "na",
+        "k"
+      ],
+      "pages": "26–28"
+    },
+    {
+      "id": "ex-mammal-cbc",
+      "group": "mammal",
+      "name": "Small mammal CBC",
+      "code": "Component of AE200",
+      "specimen": "EDTA or heparinized whole blood",
+      "components": [
+        "rbc",
+        "pcv",
+        "hgb",
+        "wbc",
+        "seg",
+        "lym",
+        "mono",
+        "eos",
+        "baso",
+        "plt"
+      ],
+      "pages": "4–5, 10–11"
+    },
+    {
+      "id": "ex-mammal-combo",
+      "group": "mammal",
+      "name": "Small mammal comprehensive chemistry + CBC",
+      "code": "AE200",
+      "specimen": "Serum + whole blood; smear as applicable",
+      "components": [
+        "tp",
+        "alb",
+        "glob",
+        "alp",
+        "ast",
+        "alt",
+        "tbili",
+        "urea",
+        "ca",
+        "cl",
+        "chol",
+        "crea",
+        "ck",
+        "glu",
+        "phos",
+        "k",
+        "na",
+        "rbc",
+        "pcv",
+        "hgb",
+        "wbc",
+        "seg",
+        "lym",
+        "mono",
+        "eos",
+        "baso",
+        "plt"
+      ],
+      "pages": "10–11"
+    },
+    {
+      "id": "ex-mammal-stdcombo",
+      "group": "mammal",
+      "name": "Small mammal standard chemistry + CBC",
+      "code": "AE220",
+      "specimen": "Serum + whole blood",
+      "components": [
+        "tp",
+        "tbili",
+        "alp",
+        "alt",
+        "phos",
+        "urea",
+        "crea",
+        "cl",
+        "glu",
+        "ca",
+        "na",
+        "k",
+        "rbc",
+        "pcv",
+        "hgb",
+        "wbc",
+        "seg",
+        "lym",
+        "mono",
+        "eos",
+        "baso",
+        "plt"
+      ],
+      "pages": "29–30"
+    },
+    {
+      "id": "ex-bile",
+      "group": "avian reptile",
+      "name": "Single bile acids",
+      "code": "AE260",
+      "specimen": "Serum or panel-specific plasma",
+      "components": [
+        "bile"
+      ],
+      "pages": "4"
+    },
+    {
+      "id": "ex-eph",
+      "group": "avian",
+      "name": "Protein electrophoresis",
+      "code": "AE300",
+      "specimen": "Serum; published ranges in this atlas are plasma-method examples",
+      "components": [
+        "tp",
+        "prealb",
+        "ealb",
+        "a1",
+        "a2",
+        "beta",
+        "gamma"
+      ],
+      "pages": "22–23"
+    },
+    {
+      "id": "ex-av-bile",
+      "group": "avian",
+      "name": "Comprehensive chemistry + CBC + bile acids",
+      "code": "AE021",
+      "specimen": "Heparinized plasma + whole blood + smears",
+      "components": [
+        "tp",
+        "alb",
+        "glob",
+        "ast",
+        "cl",
+        "chol",
+        "glu",
+        "phos",
+        "ca",
+        "ck",
+        "na",
+        "k",
+        "ua",
+        "wbc",
+        "pcv",
+        "het",
+        "bands",
+        "lym",
+        "mono",
+        "eos",
+        "baso",
+        "azuro",
+        "thrombocytes",
+        "parasites",
+        "bile"
+      ],
+      "pages": "12–13"
+    },
+    {
+      "id": "ex-av-eph",
+      "group": "avian",
+      "name": "Comprehensive chemistry + CBC + bile acids + EPH",
+      "code": "AE025",
+      "specimen": "Heparinized plasma + whole blood + smears",
+      "components": [
+        "tp",
+        "alb",
+        "glob",
+        "ast",
+        "cl",
+        "chol",
+        "glu",
+        "phos",
+        "ca",
+        "ck",
+        "na",
+        "k",
+        "ua",
+        "wbc",
+        "pcv",
+        "het",
+        "bands",
+        "lym",
+        "mono",
+        "eos",
+        "baso",
+        "azuro",
+        "thrombocytes",
+        "parasites",
+        "bile",
+        "prealb",
+        "ealb",
+        "a1",
+        "a2",
+        "beta",
+        "gamma"
+      ],
+      "pages": "14"
+    },
+    {
+      "id": "ex-av-ephgram",
+      "group": "avian",
+      "name": "Comprehensive chemistry + CBC + EPH + Gram stain",
+      "code": "AE060",
+      "specimen": "Heparinized blood/plasma + fecal slides",
+      "components": [
+        "tp",
+        "alb",
+        "glob",
+        "ast",
+        "cl",
+        "chol",
+        "glu",
+        "phos",
+        "ca",
+        "ck",
+        "na",
+        "k",
+        "ua",
+        "wbc",
+        "pcv",
+        "het",
+        "bands",
+        "lym",
+        "mono",
+        "eos",
+        "baso",
+        "azuro",
+        "thrombocytes",
+        "parasites",
+        "prealb",
+        "ealb",
+        "a1",
+        "a2",
+        "beta",
+        "gamma",
+        "gram"
+      ],
+      "pages": "14–15"
+    },
+    {
+      "id": "ex-av-diarrhea",
+      "group": "avian",
+      "name": "Diarrhea profile",
+      "code": "AE070",
+      "specimen": "Blood/plasma + feces + slides + culture swab",
+      "components": [
+        "tp",
+        "alb",
+        "glob",
+        "ast",
+        "cl",
+        "chol",
+        "glu",
+        "phos",
+        "ca",
+        "ck",
+        "na",
+        "k",
+        "ua",
+        "wbc",
+        "pcv",
+        "het",
+        "bands",
+        "lym",
+        "mono",
+        "eos",
+        "baso",
+        "azuro",
+        "thrombocytes",
+        "parasites",
+        "gram",
+        "culture",
+        "giardia"
+      ],
+      "pages": "16–17"
+    },
+    {
+      "id": "ex-av-feather",
+      "group": "avian",
+      "name": "Feather picker profile",
+      "code": "AE080",
+      "specimen": "Blood/plasma + feces + slides + culture swab",
+      "components": [
+        "tp",
+        "alb",
+        "glob",
+        "ast",
+        "cl",
+        "chol",
+        "glu",
+        "phos",
+        "ca",
+        "ck",
+        "na",
+        "k",
+        "ua",
+        "culture",
+        "giardia",
+        "gram",
+        "pbfd",
+        "prealb",
+        "ealb",
+        "a1",
+        "a2",
+        "beta",
+        "gamma"
+      ],
+      "pages": "19"
+    },
+    {
+      "id": "ex-av-post",
+      "group": "avian",
+      "name": "Post-purchase profile",
+      "code": "AE030",
+      "specimen": "Blood/plasma + feces + swabs",
+      "components": [
+        "tp",
+        "alb",
+        "glob",
+        "ast",
+        "cl",
+        "chol",
+        "glu",
+        "phos",
+        "ca",
+        "ck",
+        "na",
+        "k",
+        "ua",
+        "wbc",
+        "pcv",
+        "het",
+        "bands",
+        "lym",
+        "mono",
+        "eos",
+        "baso",
+        "azuro",
+        "thrombocytes",
+        "parasites",
+        "chlamt",
+        "giardia",
+        "gram",
+        "pbfd",
+        "polyomas",
+        "prealb",
+        "ealb",
+        "a1",
+        "a2",
+        "beta",
+        "gamma"
+      ],
+      "pages": "15–16"
+    },
+    {
+      "id": "ex-av-pupd",
+      "group": "avian",
+      "name": "PU/PD profile",
+      "code": "AE110",
+      "specimen": "Blood/plasma + urine",
+      "components": [
+        "tp",
+        "alb",
+        "glob",
+        "ast",
+        "cl",
+        "chol",
+        "glu",
+        "phos",
+        "ca",
+        "ck",
+        "na",
+        "k",
+        "ua",
+        "wbc",
+        "pcv",
+        "het",
+        "bands",
+        "lym",
+        "mono",
+        "eos",
+        "baso",
+        "azuro",
+        "thrombocytes",
+        "parasites",
+        "prealb",
+        "ealb",
+        "a1",
+        "a2",
+        "beta",
+        "gamma",
+        "urinalysis"
+      ],
+      "pages": "23–24"
+    },
+    {
+      "id": "ex-av-extended",
+      "group": "avian",
+      "name": "Comprehensive chemistry + CBC + bile acids + Chlamydia titer + EPH",
+      "code": "AE090",
+      "specimen": "Heparinized blood/plasma",
+      "components": [
+        "tp",
+        "alb",
+        "glob",
+        "ast",
+        "cl",
+        "chol",
+        "glu",
+        "phos",
+        "ca",
+        "ck",
+        "na",
+        "k",
+        "ua",
+        "wbc",
+        "pcv",
+        "het",
+        "bands",
+        "lym",
+        "mono",
+        "eos",
+        "baso",
+        "azuro",
+        "thrombocytes",
+        "parasites",
+        "bile",
+        "chlamt",
+        "prealb",
+        "ealb",
+        "a1",
+        "a2",
+        "beta",
+        "gamma"
+      ],
+      "pages": "13"
+    },
+    {
+      "id": "ex-av-std-bile",
+      "group": "avian",
+      "name": "Standard chemistry + CBC + bile acids",
+      "code": "AE051",
+      "specimen": "Heparinized plasma + whole blood + smears",
+      "components": [
+        "tp",
+        "ast",
+        "phos",
+        "glu",
+        "ca",
+        "ck",
+        "ua",
+        "wbc",
+        "pcv",
+        "het",
+        "bands",
+        "lym",
+        "mono",
+        "eos",
+        "baso",
+        "azuro",
+        "thrombocytes",
+        "parasites",
+        "bile"
+      ],
+      "pages": "30–31"
+    },
+    {
+      "id": "ex-av-std-eph",
+      "group": "avian",
+      "name": "Standard chemistry + bile acids + EPH",
+      "code": "AE055",
+      "specimen": "Heparinized plasma / lab-specific specimen",
+      "components": [
+        "tp",
+        "ast",
+        "phos",
+        "glu",
+        "ca",
+        "ck",
+        "ua",
+        "bile",
+        "prealb",
+        "ealb",
+        "a1",
+        "a2",
+        "beta",
+        "gamma"
+      ],
+      "pages": "28–29"
+    },
+    {
+      "id": "ex-ferret-adrenal",
+      "group": "ferret",
+      "name": "Adrenal androgen panel",
+      "code": "S17116",
+      "specimen": "Heparinized plasma",
+      "components": [
+        "estr",
+        "prog",
+        "andro"
+      ],
+      "pages": "1–2"
+    },
+    {
+      "id": "ex-ferret-ins",
+      "group": "ferret",
+      "name": "Chemistry + CBC + UA + insulin",
+      "code": "AE230",
+      "specimen": "Serum or heparinized plasma + whole blood + urine",
+      "components": [
+        "tp",
+        "alb",
+        "glob",
+        "alp",
+        "ast",
+        "alt",
+        "tbili",
+        "urea",
+        "ca",
+        "cl",
+        "chol",
+        "crea",
+        "ck",
+        "glu",
+        "phos",
+        "k",
+        "na",
+        "rbc",
+        "pcv",
+        "hgb",
+        "wbc",
+        "seg",
+        "lym",
+        "mono",
+        "eos",
+        "baso",
+        "plt",
+        "urinalysis",
+        "insulin"
+      ],
+      "pages": "15"
+    },
+    {
+      "id": "ex-rabbit-neuro",
+      "group": "rabbit",
+      "name": "Neurologic profile",
+      "code": "AE240",
+      "specimen": "Serum/plasma + whole blood",
+      "components": [
+        "tp",
+        "alb",
+        "glob",
+        "alp",
+        "ast",
+        "alt",
+        "tbili",
+        "urea",
+        "ca",
+        "cl",
+        "chol",
+        "crea",
+        "ck",
+        "glu",
+        "phos",
+        "k",
+        "na",
+        "rbc",
+        "pcv",
+        "hgb",
+        "wbc",
+        "seg",
+        "lym",
+        "mono",
+        "eos",
+        "baso",
+        "plt",
+        "ecun",
+        "pasteur"
+      ],
+      "pages": "22"
+    },
+    {
+      "id": "ex-rabbit-sero",
+      "group": "rabbit",
+      "name": "Serologic profile",
+      "code": "",
+      "specimen": "Serum",
+      "components": [
+        "ecun",
+        "pasteur"
+      ],
+      "pages": "25"
+    },
+    {
+      "id": "ex-asperg",
+      "group": "avian",
+      "name": "Aspergillus profile",
+      "code": "S85359",
+      "specimen": "Serum",
+      "components": [
+        "asperab",
+        "asperag",
+        "prealb",
+        "ealb",
+        "a1",
+        "a2",
+        "beta",
+        "gamma"
+      ],
+      "pages": "2–3"
+    },
+    {
+      "id": "ex-chlam",
+      "group": "avian",
+      "name": "Chlamydia profile",
+      "code": "S85206",
+      "specimen": "Whole blood + serum + choanal/cloacal swab",
+      "components": [
+        "chlampcrb",
+        "chlampcrs",
+        "chlamab",
+        "chlamt"
+      ],
+      "pages": "5–6"
+    },
+    {
+      "id": "ex-av-id",
+      "group": "avian",
+      "name": "Avian infectious disease panel",
+      "code": "",
+      "specimen": "Serum + heparinized whole blood",
+      "components": [
+        "pbfd",
+        "polyomab",
+        "chlamt"
+      ],
+      "pages": "19"
+    },
+    {
+      "id": "ex-metals",
+      "group": "avian",
+      "name": "Metals panel",
+      "code": "",
+      "specimen": "Heparinized whole blood (panel); confirm matrix",
+      "components": [
+        "lead",
+        "zinc",
+        "copper"
+      ],
+      "pages": "20"
+    }
+  ],
+  "specialty": [
+    {
+      "id": "ex-asperab",
+      "group": "avian",
+      "name": "Aspergillus antibody ELISA",
+      "code": "S16011",
+      "specimen": "Serum",
+      "method": "Antibody ELISA",
+      "kind": "assay",
+      "pages": "2",
+      "components": [
+        "asperab"
+      ]
+    },
+    {
+      "id": "ex-asperag",
+      "group": "avian",
+      "name": "Aspergillus galactomannan antigen",
+      "code": "S85358",
+      "specimen": "Serum",
+      "method": "Antigen EIA",
+      "kind": "assay",
+      "pages": "2–3",
+      "components": [
+        "asperag"
+      ]
+    },
+    {
+      "id": "ex-bornavirus",
+      "group": "avian",
+      "name": "Avian bornavirus PCR (CNS tissue)",
+      "code": "",
+      "specimen": "Frozen brain tissue",
+      "method": "PCR",
+      "kind": "PCR",
+      "pages": "3",
+      "components": [
+        "bornavirus"
+      ]
+    },
+    {
+      "id": "ex-lead",
+      "group": "avian",
+      "name": "Blood lead level",
+      "code": "AE290",
+      "specimen": "Heparinized whole blood",
+      "method": "Quantitative metal assay",
+      "kind": "numeric",
+      "pages": "4",
+      "components": [
+        "lead"
+      ]
+    },
+    {
+      "id": "ex-chlampcrb",
+      "group": "avian",
+      "name": "Chlamydia PCR – blood",
+      "code": "S16788",
+      "specimen": "Heparinized whole blood",
+      "method": "PCR",
+      "kind": "PCR",
+      "pages": "5",
+      "components": [
+        "chlampcrb"
+      ]
+    },
+    {
+      "id": "ex-chlampcrs",
+      "group": "avian",
+      "name": "Chlamydia PCR – swab",
+      "code": "S16672",
+      "specimen": "Choanal/cloacal or fresh fecal swab",
+      "method": "PCR",
+      "kind": "PCR",
+      "pages": "5–6",
+      "components": [
+        "chlampcrs"
+      ]
+    },
+    {
+      "id": "ex-chlamab",
+      "group": "avian",
+      "name": "Chlamydia antibody ELISA",
+      "code": "",
+      "specimen": "Serum",
+      "method": "Antibody ELISA",
+      "kind": "assay",
+      "pages": "6",
+      "components": [
+        "chlamab"
+      ]
+    },
+    {
+      "id": "ex-chlamt",
+      "group": "avian",
+      "name": "Chlamydia titer EBA",
+      "code": "S16670",
+      "specimen": "Serum",
+      "method": "Antibody titer",
+      "kind": "assay",
+      "pages": "6",
+      "components": [
+        "chlamt"
+      ]
+    },
+    {
+      "id": "ex-crypto",
+      "group": "avian reptile mammal",
+      "name": "Cryptosporidium rtPCR",
+      "code": "",
+      "specimen": "Feces, intestinal contents or fresh intestine",
+      "method": "Genus-level PCR",
+      "kind": "PCR",
+      "pages": "16",
+      "components": [
+        "crypto"
+      ]
+    },
+    {
+      "id": "ex-dist",
+      "group": "ferret",
+      "name": "Distemper PCR",
+      "code": "S16501",
+      "specimen": "Lab-specified urine, blood, CSF, tissue or swab",
+      "method": "PCR",
+      "kind": "PCR",
+      "pages": "17",
+      "components": [
+        "dist"
+      ]
+    },
+    {
+      "id": "ex-distt",
+      "group": "ferret",
+      "name": "Distemper neutralizing antibody titer",
+      "code": "S16107",
+      "specimen": "Serum",
+      "method": "Neutralization",
+      "kind": "assay",
+      "pages": "17–18",
+      "components": [
+        "distt"
+      ]
+    },
+    {
+      "id": "ex-ecun",
+      "group": "rabbit",
+      "name": "Encephalitozoon cuniculi IgG",
+      "code": "S16877",
+      "specimen": "Serum",
+      "method": "IgG antibody",
+      "kind": "assay",
+      "pages": "18",
+      "components": [
+        "ecun"
+      ]
+    },
+    {
+      "id": "ex-estr",
+      "group": "ferret",
+      "name": "Estradiol (ferret)",
+      "code": "",
+      "specimen": "Serum",
+      "method": "Quantitative hormone assay",
+      "kind": "numeric",
+      "pages": "18",
+      "components": [
+        "estr"
+      ]
+    },
+    {
+      "id": "ex-influenza",
+      "group": "avian",
+      "name": "Avian influenza serology",
+      "code": "",
+      "specimen": "Serum",
+      "method": "Confirm assay with laboratory",
+      "kind": "assay",
+      "pages": "20",
+      "components": [
+        "influenza"
+      ]
+    },
+    {
+      "id": "ex-mycorep",
+      "group": "reptile",
+      "name": "Mycoplasma (reptile/turtle)",
+      "code": "",
+      "specimen": "Lab-specified plasma or blood",
+      "method": "Method depends on species",
+      "kind": "assay",
+      "pages": "21",
+      "components": [
+        "mycorep"
+      ]
+    },
+    {
+      "id": "ex-mycopcr",
+      "group": "avian reptile mammal",
+      "name": "Mycoplasma PCR",
+      "code": "S16789",
+      "specimen": "Site-specific fresh tissue, fluid or dry swab",
+      "method": "PCR",
+      "kind": "PCR",
+      "pages": "21",
+      "components": [
+        "mycopcr"
+      ]
+    },
+    {
+      "id": "ex-pbfd",
+      "group": "avian",
+      "name": "Psittacine beak and feather disease",
+      "code": "S16085",
+      "specimen": "EDTA or heparinized whole blood",
+      "method": "Lab-specific molecular assay",
+      "kind": "PCR",
+      "pages": "23",
+      "components": [
+        "pbfd"
+      ]
+    },
+    {
+      "id": "ex-ring",
+      "group": "mammal",
+      "name": "Ringworm PCR",
+      "code": "T984",
+      "specimen": "Plucked hairs with roots, scraping or toothbrush",
+      "method": "Dermatophyte PCR",
+      "kind": "PCR",
+      "pages": "24",
+      "components": [
+        "ring"
+      ]
+    },
+    {
+      "id": "ex-ringculture",
+      "group": "mammal",
+      "name": "Ringworm PCR + dermatophyte culture",
+      "code": "T988",
+      "specimen": "Dry hair / skin sample; culture as applicable",
+      "method": "PCR and culture",
+      "kind": "assay",
+      "pages": "25",
+      "components": [
+        "ringculture"
+      ]
+    },
+    {
+      "id": "ex-toxo",
+      "group": "avian reptile mammal",
+      "name": "Toxoplasma IgG and IgM",
+      "code": "S16792",
+      "specimen": "Serum",
+      "method": "Antibody assay",
+      "kind": "assay",
+      "pages": "31",
+      "components": [
+        "toxo"
+      ]
+    },
+    {
+      "id": "ex-wnv-t",
+      "group": "avian mammal",
+      "name": "West Nile titer (PRNT + IgM ELISA)",
+      "code": "S85448",
+      "specimen": "Avian heparinized plasma or mammalian serum",
+      "method": "Serology",
+      "kind": "assay",
+      "pages": "31",
+      "components": [
+        "wnv-t"
+      ]
+    },
+    {
+      "id": "ex-wnv",
+      "group": "avian",
+      "name": "West Nile virus PCR",
+      "code": "S85449",
+      "specimen": "Lab-specified whole blood or tissue",
+      "method": "PCR",
+      "kind": "PCR",
+      "pages": "32",
+      "components": [
+        "wnv"
+      ]
+    },
+    {
+      "id": "ex-zinc",
+      "group": "avian",
+      "name": "Zinc assay",
+      "code": "S16012",
+      "specimen": "Serum",
+      "method": "Quantitative assay",
+      "kind": "numeric",
+      "pages": "32",
+      "components": [
+        "zinc"
+      ]
+    },
+    {
+      "id": "ex-copper",
+      "group": "avian",
+      "name": "Copper assay",
+      "code": "",
+      "specimen": "Lab-specified matrix",
+      "method": "Quantitative assay",
+      "kind": "numeric",
+      "pages": "20",
+      "components": [
+        "copper"
+      ]
+    },
+    {
+      "id": "ex-sex",
+      "group": "avian",
+      "name": "Zoogen DNA sexing",
+      "code": "S16095",
+      "specimen": "Blood spot on specified card",
+      "method": "DNA sexing",
+      "kind": "categorical",
+      "pages": "33",
+      "components": [
+        "sex"
+      ]
+    },
+    {
+      "id": "ex-polyomab",
+      "group": "avian",
+      "name": "Polyomavirus PCR – blood",
+      "code": "",
+      "specimen": "Whole blood",
+      "method": "PCR",
+      "kind": "PCR",
+      "pages": "19",
+      "components": [
+        "polyomab"
+      ]
+    },
+    {
+      "id": "ex-polyomas",
+      "group": "avian",
+      "name": "Polyomavirus PCR – swab",
+      "code": "",
+      "specimen": "Lab-specified swab",
+      "method": "PCR",
+      "kind": "PCR",
+      "pages": "15–16",
+      "components": [
+        "polyomas"
+      ]
+    },
+    {
+      "id": "ex-pasteur",
+      "group": "rabbit",
+      "name": "Pasteurella antibody titer",
+      "code": "",
+      "specimen": "Serum",
+      "method": "Serology",
+      "kind": "assay",
+      "pages": "22,25",
+      "components": [
+        "pasteur"
+      ]
+    },
+    {
+      "id": "ex-giardia",
+      "group": "avian",
+      "name": "Giardia antigen ELISA",
+      "code": "",
+      "specimen": "Feces",
+      "method": "Antigen ELISA",
+      "kind": "assay",
+      "pages": "16–17",
+      "components": [
+        "giardia"
+      ]
+    },
+    {
+      "id": "ex-gram",
+      "group": "avian",
+      "name": "Fecal Gram stain",
+      "code": "",
+      "specimen": "Fresh fecal slide",
+      "method": "Microscopy",
+      "kind": "categorical",
+      "pages": "14–17",
+      "components": [
+        "gram"
+      ]
+    },
+    {
+      "id": "ex-culture",
+      "group": "avian reptile mammal",
+      "name": "Aerobic culture",
+      "code": "",
+      "specimen": "Site-specific sample",
+      "method": "Culture",
+      "kind": "categorical",
+      "pages": "16–17",
+      "components": [
+        "culture"
+      ]
+    },
+    {
+      "id": "ex-insulin",
+      "group": "ferret",
+      "name": "Insulin with concurrent glucose",
+      "code": "",
+      "specimen": "Serum",
+      "method": "Hormone assay",
+      "kind": "numeric",
+      "pages": "15",
+      "components": [
+        "insulin"
+      ]
+    },
+    {
+      "id": "ex-urinalysis",
+      "group": "avian mammal",
+      "name": "Urinalysis",
+      "code": "",
+      "specimen": "Urine / species-appropriate sample",
+      "method": "Urine analysis",
+      "kind": "categorical",
+      "pages": "15,24",
+      "components": [
+        "urinalysis"
+      ]
+    }
+  ]
+}
