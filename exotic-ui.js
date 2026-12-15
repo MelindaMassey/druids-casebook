@@ -38,4 +38,4 @@ for(const [id,values] of Object.entries(exCaseValues)){let profile=exoticProfile
 // Credit equivalent evidence when a combined panel actually contains the scored component.
 const v3Finish=finishWork;finishWork=function(){const profile=exoticProfileFor(work.id);if(profile){const w=workups[work.id];for(const [key] of w.key){if(work.ordered.includes(key))continue;let required=exoticTestById[key];if(required&&work.ordered.some(id=>{let t=exoticTestById[id];return t&&w.panels[id]&&required.components.every(c=>t.components.includes(c))}))work.ordered.push(key)}}v3Finish()};
 // Initial render after registering the new cases and routes.
-go('home');
+// Initialization moved to v4-ui.js.

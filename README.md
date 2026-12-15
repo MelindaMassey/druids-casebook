@@ -1,24 +1,18 @@
-# The Druid's Casebook — v2 alpha
+# The Druid’s Casebook — Version 4 alpha
 
-Open Druids_Casebook_V2.html in a regular browser; it is a standalone file. For hosting, serve the files in casebook-build/ together (index.html is the entry point). No npm build or backend is required. Existing alpha v1 local-storage key is retained; if a different file origin is used, export your prior JSON progress from Journal and import it in v2. Back up progress before changing versions.
+A woodland veterinary learning game focused on dogs, cats and exotic animals. This revision preserves the previous diagnostic workups, avian/exotic reference intervals, sanctuary, Tree of Mastery, relics, original approved companions and local progress.
 
-## Features
-- Original approved nine-creature artwork, forest/moss/parchment/gold/amethyst/oak palette, existing six mastery divisions, sanctuary, relics, collection, journal and review queue.
-- 3 new interactive workups (dog suspected glomerular protein loss, feline urethral obstruction, reptile nutritional secondary hyperparathyroidism); 4 original guided clinical encounters; 15 knowledge drills (13 new + 2 original). Daily workup rotates through the 3 new cases by local calendar date. Select Workup to choose any of them.
-- 72 diagnostic catalog entries across core lab work, imaging, endocrine, chemistry add-ons, cytology and specialty testing. A catalog entry without an authored patient result is explicitly unavailable. Not all tests are appropriate for every species. Sample and method fields are indicative, not laboratory submission instructions.
-- Illustrative laboratory reference intervals, numerical flags and bars; original SVG microhematocrit, generic rapid assay, blood-cell schematic, ECG strip and urine/blood gas visuals. Imaging reports are text with selected external teaching links; actual case-matched images are not yet assigned. Screenshots were used as workflow references, not embedded or copied.
-- Searchable diagnoses and evidence debrief; points = correct diagnosis + each key ordered panel. Three stars require correct diagnosis and all key panels. Supportive/exclusion tests do not penalize. Evidence scoring measures test selection, not independent interpretation or clinical competency. Progress reuses v1 unique-question accounting.
-- Learning hub with 9 topic courses and 13 short modules, diagnostic atlas with searchable catalog, links to prior drills and review.
+## What's new
+- Sad patient portraits selected by species during clinical encounters, happy on successful completion. Special hard/rare cases can be explicitly marked for griffin/unicorn artwork.
+- Clickable Grove Guide card; independent of patient artwork. Fox and cat are starter companions. Lifetime XP unlocks rabbit (250), owl (750), bear (1,500), otter (3,000), dragon (6,000), griffin (12,000), unicorn (25,000). Selection persists, no XP is spent. Locked sprites are silhouettes.
+- Diagnostic pattern library: 12 study categories; pattern cards, parameters, walkthroughs, illustrative numerical findings and interpretation practice. References link to Cornell eClinPath and other educational resources. Selected real CC BY teaching images are remotely hosted and attributed; remaining microscope icons and lab readouts are original schematics. Avian, exotic and small mammal atlas links are included.
+- Breed Associations: searchable and paginated draft index based on the 2018 third edition of Gough, Thomas & O’Neill, *Breed Predispositions to Disease in Dogs and Cats*. 2,790 unique extracted breed–condition topics, 320 breed headings (including cross-references and aliases), and 679 disease-description headings. Filters by species and body system. Easy multiple-choice, hard typed recall and basic clinical-context exercises. Source citations and printed/PDF page locators. Five XP per first correct prompt; replay does not duplicate reward. Not all topics are proven risk associations, and all automated entries need review.
 
-## Medical and image references
-Clinical content is simulated and requires veterinary review before publication. Example numeric intervals are illustrative, not validated clinical laboratory reference intervals. Clinical references include IRIS Proteinuria (https://www.iris-kidney.com/proteinuria), Cornell eClinpath (https://eclinpath.com/), Cornell reference intervals (https://eclinpath.com/test-basics/reference-intervals/) and Merck Veterinary Manual (https://www.merckvetmanual.com/). The screenshots informed the dog example and design; cat and reptile values/observations are fictional. No patient-specific imaging is fabricated. External reference links: canine thoracic radiograph, Ophélie TISSIER, CC BY-SA 4.0; canine erythrocyte micrograph, Montoya-Navarrete et al. 2022, DOI 10.3389/fvets.2022.998438, CC BY 4.0. Links open online; image files are not bundled. Actual clinical teaching imagery must be matched to cases and reviewed with appropriate rights before publication.
+See DEPLOYMENT.md for installation, clinical and publication limits, and testing status. The previous live repository and case bank have not been modified.
 
-## Implementation
-- data.js: original curriculum and cases
-- art.js: approved original creature art
-- workup-data.js: new catalog, patient panels, case evidence and modules
-- app.js: prior state, progression, UI and review engine
-- workup.js: diagnostic workflow, visual reports, course and atlas screens
-- style.css: responsive woodland design
-
-Prototype only: no accounts, cloud sync, actual laboratory turnaround, community discussion, complete curriculum, or live repository integration. Existing expanded external case bank has not been integrated. Tested mobile viewport using Chromium with simulated localStorage; full device/storage compatibility and clinical review remain outstanding.
+## Files
+- `index.html`, `style.css`, `app.js`, `art.js`: site, visual system, progress and companion assets
+- `data.js`, `workup-data.js`, `workup.js`: existing curriculum and case engine
+- `exotic-data.js`, `exotic-ui.js`, `exotic-reference.json`, `Casebook_Exotic_Reference_Intervals.csv`: species reference library
+- `breed-data.js`, `pattern-data.js`, `v4-ui.js`: new study data and features
+- `assets/companions/`: approved individual poses and sprite sheets
