@@ -11,3 +11,6 @@ Each topic has Journal entries, Reference images, Diagnostics, Practice question
 The fish and poultry icons are simple original vector illustrations pending dedicated pixel art. Medical content remains draft educational material, not a verified clinical reference. Existing breed-index and external-image limitations remain. No textbook PDF is included.
 
 This is a separate preview; do not overwrite the existing clinical case bank. Browser interaction tests used isolated Chromium and simulated storage; real deployed browser storage and live repository integration were not tested.
+
+## V7 starter: Google Drive source-backed content
+50 introductory notes, source links, diagnostic study guidance and recall prompts. All other topics are retained. Private Drive links are included; review before public deployment. No source PDFs or copied textbook chapters included. Fish and phoenix art used as species-card icons only. Clinical and source review incomplete; not a treatment protocol.
