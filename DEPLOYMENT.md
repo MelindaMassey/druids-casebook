@@ -1,9 +1,5 @@
-# Deploy V5 safely
+# Deploying the V6 preview
 
-1. Extract this ZIP.
-2. Create a separate development branch in your GitHub repository.
-3. Copy the entire casebook-v5-preview folder to the branch. Do not replace the existing case bank or site root.
-4. Test index.html via a static web server or GitHub Pages preview. Check the workup art, guide switching, journal and progress export/import.
-5. Merge only after reviewing the educational content and confirming the intended integration.
+Static website: no build tools or server services required. Upload the complete `casebook-v6-preview` folder into a development branch or separate preview directory of your existing repository. Do not replace the live root `index.html` or clinical case library. Deploy the branch or folder using your existing GitHub Pages configuration; verify the published preview URL before replacing anything live.
 
-If opening the standalone HTML from a different file or URL, browser storage may be separate. Export and import the existing JSON progress backup via Journal → Profile & progress. The original repository was not modified.
+The standalone HTML in the chat is a separate portable preview. Before moving between different origins, use Profile & progress to export a backup and import it in the new location. V6 uses the same progress storage key as V5; actual preservation depends on the browser origin.
